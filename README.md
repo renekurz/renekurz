@@ -49,7 +49,7 @@
 
 ### 🌐 Live Projects
 
-**Kursly** — An online learning platform for creating, sharing and taking courses. Built and deployed by me.
+**Kursly** — A web app I built for university students in German-speaking countries to track ECTS, grades, exams and flashcards in one place, including AI-generated flashcards from their own lecture notes.
 <br>
 [![kursly.app](https://img.shields.io/badge/Kursly-kursly.app-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kursly.app)
 
