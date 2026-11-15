@@ -20,7 +20,7 @@
 - 🐍 I mostly build with **Python** — APIs, backend services, and small full-stack tools
 - 💼 Working with the **SAP Cloud Application Programming Model (CAP)** on SAP BTP
 - 🌱 Always learning something new and turning it into a project
-- 📜 Preparing for the Anthropic Claude Certified Developer – Foundations (CCDV-F) certification
+- ✅ **Claude Certified Developer – Foundations (CCDV-F)** — certified by Anthropic
 - 🏢 Working at [@clouddnagmbh](https://github.com/clouddnagmbh)
 - 🫠 Currently: *juggling work, studies & side projects*
 - 💬 Ask me about Python, backend development, APIs, and SAP CAP
@@ -44,6 +44,14 @@
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+
+---
+
+### 🌐 Live Projects
+
+**Kursly** — An online learning platform for creating, sharing and taking courses. Built and deployed by me.
+<br>
+[![kursly.app](https://img.shields.io/badge/Kursly-kursly.app-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kursly.app)
 
 ---
 
