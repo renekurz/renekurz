@@ -17,13 +17,17 @@
 ### About Me
 
 - 🎓 Studying **Business Informatics (B.Sc.)** at [FH Burgenland](https://hochschule-burgenland.at/) in Eisenstadt
-- 🐍 I mostly build with **Python** — APIs, backend services, and small full-stack tools
 - 💼 Working with the **SAP Cloud Application Programming Model (CAP)** on SAP BTP
 - 🌱 Always learning something new and turning it into a project
-- ✅ **Claude Certified Developer – Foundations (CCDV-F)** — certified by Anthropic
 - 🏢 Working at [@clouddnagmbh](https://github.com/clouddnagmbh)
 - 🫠 Currently: *juggling work, studies & side projects*
 - 💬 Ask me about Python, backend development, APIs, and SAP CAP
+
+---
+
+### 🎖️ Certifications
+
+[![Claude Certified Developer](https://img.shields.io/badge/Claude_Certified_Developer-Foundations_(CCDV--F)-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://www.credly.com/badges/f58e8676-3e54-4792-8daa-c5d249e46f10/public_url)
 
 ---
 
