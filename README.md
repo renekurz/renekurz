@@ -21,7 +21,6 @@
 - 🌱 Always learning something new and turning it into a project
 - 🏢 Working at [@clouddnagmbh](https://github.com/clouddnagmbh)
 - 🫠 Currently: *juggling work, studies & side projects*
-- 💬 Ask me about Python, backend development, APIs, and SAP CAP
 
 ---
 
