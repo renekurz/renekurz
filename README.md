@@ -69,11 +69,11 @@
 
 ### 🎓 Education
 
-**[Hochschule Burgenland](https://hochschule-burgenland.at/)** — Eisenstadt
-<br>Bachelor of Science in Engineering (BSc), Wirtschaftsinformatik · *Sep. 2026 – Aug. 2029*
+**[Hochschule Burgenland](https://hochschule-burgenland.at/)** · Eisenstadt, Austria
+<br>🎓 BSc in Engineering — Business Informatics &nbsp;·&nbsp; 📅 Sep 2026 – Aug 2029
 
-**HTL Pinkafeld**
-<br>Matura, Informatik · *Sep. 2019 – Juni 2024*
+**[HTL Pinkafeld](https://www.htlpinkafeld.at/)** · Pinkafeld, Austria
+<br>🎓 Higher Technical College Diploma (Matura) — Computer Science &nbsp;·&nbsp; 📅 Sep 2019 – Jun 2024
 
 ---
 
