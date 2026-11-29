@@ -53,6 +53,14 @@
 <br>
 [![kursly.app](https://img.shields.io/badge/Kursly-kursly.app-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kursly.app)
 
+**Haushly** — A web app I built for couples and shared households: one budget book to import bank CSVs, split shared costs fairly and keep private spending private. Running on Next.js and self-hosted Supabase.
+<br>
+[![haushly.app](https://img.shields.io/badge/Haushly-haushly.app-059669?style=for-the-badge&logo=googlechrome&logoColor=white)](https://haushly.app)
+
+**Lywerk** — A web app I built as the hub for my small apps: a public showcase where visitors see and try each one, and a private console where I monitor them all. Built with Next.js.
+<br>
+[![lywerk.app](https://img.shields.io/badge/Lywerk-lywerk.app-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lywerk.app)
+
 ---
 
 ### 🚀 Featured Projects
