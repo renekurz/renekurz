@@ -67,16 +67,13 @@
 
 ---
 
-### 🚀 Featured Projects
+### 🎓 Education
 
-| Project | Description |
-| --- | --- |
-| [**TaskFlow**](https://github.com/renekurz/TaskFlow) | 📋 Todo manager with authentication |
-| [**StockAPI**](https://github.com/renekurz/StockAPI) | 📦 API for a small warehouse inventory system |
-| [**CineLog**](https://github.com/renekurz/CineLog) | 🎬 An API to track and rate movies |
-| [**LinkVault**](https://github.com/renekurz/LinkVault) | 🔗 A URL shortener |
-| [**FitTrack**](https://github.com/renekurz/FitTrack) | 💪 A workout tracker |
-| [**learn-python**](https://github.com/renekurz/learn-python) | 🐍 Beginner-friendly Python examples, exercises & mini-projects |
+**[Hochschule Burgenland](https://hochschule-burgenland.at/)** — Eisenstadt
+<br>Bachelor of Science in Engineering (BSc), Wirtschaftsinformatik · *Sep. 2026 – Aug. 2029*
+
+**HTL Pinkafeld**
+<br>Matura, Informatik · *Sep. 2019 – Juni 2024*
 
 ---
 
