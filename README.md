@@ -27,6 +27,7 @@
 ### 🎖️ Certifications
 
 [![Claude Certified Developer](https://img.shields.io/badge/Claude_Certified_Developer-Foundations_(CCDV--F)-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://www.credly.com/badges/f58e8676-3e54-4792-8daa-c5d249e46f10/public_url)
+[![SAP Certified - Joule Studio Developer](https://img.shields.io/badge/SAP_Certified-Joule_Studio_Developer-0A6ED1?style=for-the-badge&logo=sap&logoColor=white)](https://www.credly.com/badges/87d9d44c-3c30-43a8-b9b3-396bf925df79/public_url)
 
 ---
 
